@@ -1,0 +1,19 @@
+# Guyo Halake
+
+Software engineer, and freelance videographer, animator and editor, in Nairobi, Kenya.
+Website: https://guyohalake.azurewebsites.net/
+GitHub: https://github.com/guyo-halake
+LinkedIn: https://www.linkedin.com/in/guyo-halake/
+Email: guyohalakeofficial@gmail.com
+
+## Projects
+- Odin AI: runs customer service and sales for businesses on WhatsApp. Gemini, n8n, Node.js, Supabase, Azure. https://guyoautomates.azurewebsites.net
+- Bill of Costs app for a law firm. React, TypeScript, FastAPI, Docker, Terraform, Azure.
+
+## Videography and editing (freelance)
+- Video editing, motion graphics and animation.
+
+## Experience
+- DevOps and infrastructure intern, AO Technologies Group
+- IT support intern, Muthokinju Paints and Cement
+- Software developer (freelance, remote), Mobit Solutions
